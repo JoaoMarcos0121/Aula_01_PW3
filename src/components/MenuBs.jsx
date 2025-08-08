@@ -1,3 +1,5 @@
+import Frase from "./Frase";
+
 function MenuBs() {
     return (
         <div>
@@ -8,6 +10,7 @@ function MenuBs() {
                     <li>Contato <strong>#2</strong></li>
                 </ul>
             </nav>
+            <Frase />
         </div>
     )
 }
